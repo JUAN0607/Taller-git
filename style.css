@@ -1,0 +1,49 @@
+
+
+html {
+    background: #000;
+}
+
+
+#titulo {
+
+    color: black;
+
+
+}
+
+#bloque1 {
+    background-color: #fff;
+    padding-top: 2%;
+    padding-bottom: 5%;
+    margin: 5% 7% 5% 7%;
+   
+}
+
+#prompt {
+
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Caja {
+margin-right: 2%;
+}
+
+#button {
+    margin: 5%;
+}
+
+/* Chrome, Edge, Safari */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}
