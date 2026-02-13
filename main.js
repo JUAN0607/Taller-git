@@ -1,19 +1,27 @@
 
-
+console.log("JS conectado");
 
 let numeroSecreto = Math.floor(Math.random() * 100) + 1;
 
+console.log("Número secreto actual:", numeroSecreto);
+
+document.getElementById("formulario").addEventListener("submit", function(event) {
+    event.preventDefault();
+    adivinarNumero();
+});
+
 function adivinarNumero() {
-    let numeroUsuario = document.getElementById("Caja").value;
+
+    let numeroUsuario = document.getElementById("numero").value;
     numeroUsuario = Number(numeroUsuario);
 
     if (numeroUsuario < 1 || numeroUsuario > 100 || isNaN(numeroUsuario)) {
-        alert("Por favor ingresa un número entre 1 y 100");
+        alert("Ingresa un número válido");
         return;
     }
 
     if (numeroUsuario === numeroSecreto) {
-        alert("¡Adivinaste el número!");
+        alert("Ganaste");
     } else if (numeroUsuario < numeroSecreto) {
         alert("El número es mayor");
     } else {
@@ -21,4 +29,5 @@ function adivinarNumero() {
     }
 
     document.getElementById("numero").value = "";
+    document.getElementById("numero").focus();
 }
